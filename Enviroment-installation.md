@@ -19,6 +19,10 @@ Android SDK can be obtained using Android Studio to download it.
 
 Get Android Studio from it's [official website](https://developer.android.com/studio/index.html).
 
+Be sure to set the enviroment variable ANDROID_HOME and include it on the path of your OS referencing to ANDROID_HOME\platform-tools.
+
 # React Native
 
 The latest install instructions can be found on the [official docs](https://facebook.github.io/react-native/docs/getting-started.html).
+
+To install some build dependencies on windows, you can use [Windows Build Tools](https://github.com/felixrieseberg/windows-build-tools).
