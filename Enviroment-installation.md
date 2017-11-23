@@ -5,6 +5,14 @@ There are two different projects for NVM which differ on the platforms they supp
 * [NVM-Windows](https://github.com/coreybutler/nvm-windows)
 
 # Yarn
+By default, installing NodeJS installs also the node package manager (npm), but there is an alternative called Yarn which brings some advantages over npm like:
+* Offline Mode
+* Deterministic installation of dependencies
+* Network performance
+* Parallel installation
+* ...
+
+You can get Yarn from it's [official website](https://yarnpkg.com)
 
 # Android SDK
 
